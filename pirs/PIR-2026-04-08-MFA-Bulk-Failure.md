@@ -18,27 +18,6 @@ On April 8 2026 at 9:15 IST, 25 users in the finance department of a financial i
 | 11:45 | Customer confirmed OTP working |
 
 ## Root Cause
-cat > PIR-2026-04-08-MFA-Bulk-Failure.md <<'EOF'
-# Post-Incident Report (PIR)
-**Incident ID:** INC-2026-0408-001
-**Date:** 2026-04-08
-**Severity:** P2
-**Status:** Resolved
-## Incident Summary
-On April 8 2026 at 9:15 IST, 25 users in the finance department of a financial institution were unable to receive SMS and OTPs while logging into the MFA system. Investigation of the Kaleyra dashboard showed REJECTED status codes for all affected numbers. The issue was escalated to L2, who identified the Kaleyra sender ID as flagged. A backup sender ID was activated and the customer confirmed that OTP delivery started working at 11:45 IST.
-## Timeline
-| Time (IST) | Event |
-|------------|-------|
-| 09:15 | Customer reported MFA failure for 25 users |
-| 09:18 | Ticket #1001 created — priority P2 |
-| 09:20 | First response sent to customer |
-| 09:35 | Kaleyra checked — REJECTED codes confirmed |
-| 10:30 | Escalated to L2 |
-| 11:30 | L2 identified: Kaleyra sender ID flagged |
-| 11:40 | Backup sender ID activated |
-| 11:45 | Customer confirmed OTP working |
-
-## Root Cause
 The incident was caused by the Kaleyra sender ID being flagged at the carrier level thus resulting in SMS OTP messages being rejected for all 25 affected phone numbers. The rejection prevented users from receiving authentication codes through SMS, while email OTP authentication remained functional.
 
 ## Impact Assessment
