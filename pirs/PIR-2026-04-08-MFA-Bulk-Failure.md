@@ -107,9 +107,9 @@ The incident was caused by the Kaleyra sender ID being flagged at the carrier le
 2. Maintain a backup SMS sender ID to prevent authentication disruptions if the primary sender ID is flagged.
 
 ## Prevention Actions
-- [ ] Configure automatic alerts for bulk SMS OTP delivery failures — Owner: L2 Support Team — Due: 15/4/2026
-- [ ] Maintain and periodically test a backup SMS sender ID — Owner: MFA Engineering Team — Due: 18/4/2-2026
+- Configure automatic alerts for bulk SMS OTP delivery failures — Owner: L2 Support Team — Due: 15/4/2026
+- Maintain and periodically test a backup SMS sender ID — Owner: MFA Engineering Team — Due: 18/4/2026
 
 ## Open Items
-- [ ] KB article to be written on SMS OTP failures and Kaleyra sender ID troubleshooting — Owner: L2 Support Team — Due: 20/4/2026
+- KB article to be written on SMS OTP failures and Kaleyra sender ID troubleshooting — Owner: L2 Support Team — Due: 20/4/2026
 
